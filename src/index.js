@@ -19,6 +19,7 @@ import isBoolean from './lib/isBoolean';
 import isLocale from './lib/isLocale';
 
 import isAbaRouting from './lib/isAbaRouting';
+import isCamelCase from './lib/isCamelCase';
 import isAlpha, { locales as isAlphaLocales } from './lib/isAlpha';
 import isAlphanumeric, { locales as isAlphanumericLocales } from './lib/isAlphanumeric';
 import isNumeric from './lib/isNumeric';
@@ -151,6 +152,7 @@ const validator = {
   isIBAN,
   isBIC,
   isAbaRouting,
+  isCamelCase,
   isAlpha,
   isAlphaLocales,
   isAlphanumeric,

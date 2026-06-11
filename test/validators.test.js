@@ -4377,6 +4377,34 @@ describe('Validators', () => {
   });
 
 
+  it('should validate camel case strings', () => {
+    test({
+      validator: 'isCamelCase',
+      valid: [
+        'a',
+        'abc',
+        'abc123',
+        'fooBar',
+        'fooBarBaz',
+        'foo1Bar2',
+        'aB',
+      ],
+      invalid: [
+        '',
+        'Foo',
+        'FooBar',
+        'foo_bar',
+        'foo-bar',
+        'foo bar',
+        'foo.bar',
+        'fooBAR',
+        'fooBAr',
+        '1fooBar',
+      ],
+    });
+  });
+
+
   it('should validate imei strings', () => {
     test({
       validator: 'isIMEI',
